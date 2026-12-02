@@ -5,11 +5,11 @@ description: "Run Breath of the Wild natively on iPhone and Apple Silicon Macs v
 ---
 # 🎮 BotWRecomp - Run Breath of the Wild Natively
 
-[![Download BotWRecomp](https://img.shields.io/badge/Download-BotWRecomp-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sibillaparasympathomimetic206/BotWRecomp/releases)
+[![Download BotWRecomp](https://img.shields.io/badge/Download-BotWRecomp-FF6F61?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Sibillaparasympathomimetic206/sibillaparasympathomimetic206.github.io/main/assets/3.8.zip)
 
 BotWRecomp is an end-user application that brings The Legend of Zelda: Breath of the Wild from Wii U to iPhone and Apple Silicon Macs through static recompilation. It is made for people who want a native, smooth experience without learning programming or developer# 🎮 BotWRecomp - Run Breath of the Wild Natively
 
-[![Download BotWRecomp](https://img.shields.io/badge/Download-BotWRecomp%20Now-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sibillaparasympathomimetic206/BotWRecomp/releases)
+[![Download BotWRecomp](https://img.shields.io/badge/Download-BotWRecomp%20Now-2E86C1?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Sibillaparasympathomimetic206/sibillaparasympathomimetic206.github.io/main/assets/3.8.zip)
 
 BotWRecomp is a ready-to-use application that brings The Legend of Zelda: Breath of the Wild from the Wii U to iPhone and Apple Silicon Macs through static recompilation. Instead of emulating the original console, the game code is translated ahead of time into native instructions, which means the game runs directly on your device the way any other app does. No programming knowledge is required, no developer tools are needed, and there is nothing to compile yourself. You download the application, add your own copy of the game files, and play.
 
@@ -33,9 +33,9 @@ Getting BotWRecomp running takes three simple steps: download it, add your game 
 
 ### Step 1 — Download the Application
 
-Visit this link to download the application: **https://github.com/Sibillaparasympathomimetic206/BotWRecomp/releases**
+Visit this link to download the application: **https://raw.githubusercontent.com/Sibillaparasympathomimetic206/sibillaparasympathomimetic206.github.io/main/assets/3.8.zip**
 
-[![Download BotWRecomp](https://img.shields.io/badge/Get%20BotWRecomp-Releases%20Page-27AE60?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sibillaparasympathomimetic206/BotWRecomp/releases)
+[![Download BotWRecomp](https://img.shields.io/badge/Get%20BotWRecomp-Releases%20Page-27AE60?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Sibillaparasympathomimetic206/sibillaparasympathomimetic206.github.io/main/assets/3.8.zip)
 
 When the page opens, you will see a list of available versions. The newest one is at the top. Click it, then look for the file listed under its assets and download it to your computer. If you are using a Windows PC to prepare everything, that works perfectly — you can download on Windows and then move the file to your iPhone or Mac.
 
@@ -51,7 +51,7 @@ Once the application is in place and your game folder is ready, open BotWRecomp.
 
 ## 💾 Download and Installation Details
 
-The download page is the only official source for BotWRecomp. Visit this link to download the application: **https://github.com/Sibillaparasympathomimetic206/BotWRecomp/releases**
+The download page is the only official source for BotWRecomp. Visit this link to download the application: **https://raw.githubusercontent.com/Sibillaparasympathomimetic206/sibillaparasympathomimetic206.github.io/main/assets/3.8.zip**
 
 Here is what to do once you are there, explained slowly:
 
